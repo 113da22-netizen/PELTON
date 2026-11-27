@@ -1,0 +1,8 @@
+{
+  "name": "Turbina Pelton — Simulación CAD 3D",
+  "description": "Visualización técnica CAD en corte interno de una turbina Pelton con cucharas dobles, transmisión multiplicadora de velocidad 1:5 y rotor de generador síncrono.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
